@@ -1,0 +1,143 @@
+{
+    "MotivoConsulta": [
+        "motivo de consulta",
+        "motivo",
+        "motivo de ingreso",
+        "razón de consulta",
+        "motivo de atención",
+        "consulta por",
+        "razón de atención",
+        "motivo de visita",
+        "motivo de evaluación",
+        "motivo de presentación"
+    ],
+    "Antecedentes": [
+        "antecedentes",
+        "antecedentes personales",
+        "ap",
+        "historia clínica previa",
+        "antecedentes médicos",
+        "antecedentes patológicos",
+        "antecedentes quirúrgicos",
+        "antecedentes familiares",
+        "antecedentes sociales",
+        "antecedentes de enfermedades"
+    ],
+    "Alergias": [
+        "alergias",
+        "reacciones alérgicas",
+        "hipersensibilidad",
+        "intolerancias",
+        "alergias conocidas",
+        "alergias a medicamentos",
+        "alergias alimentarias",
+        "alergias ambientales",
+        "alergias a sustancias"
+    ],
+    "Exploracion": [
+        "exploración",
+        "examen físico",
+        "ef",
+        "evaluación física",
+        "examen clínico",
+        "exploración clínica",
+        "examen de estado físico",
+        "evaluación del estado general",
+        "exploración sistemática"
+    ],
+    "Diagnostico": [
+        "diagnóstico",
+        "diagnosticos",
+        "dx",
+        "diagnóstico clínico",
+        "diagnóstico diferencial",
+        "diagnóstico presuntivo",
+        "diagnóstico definitivo",
+        "diagnóstico médico",
+        "diagnóstico de laboratorio"
+    ],
+    "Tratamiento": [
+        "tratamiento",
+        "plan",
+        "plan de manejo",
+        "conducta",
+        "terapia",
+        "intervención",
+        "tratamiento médico",
+        "tratamiento farmacológico",
+        "tratamiento no farmacológico",
+        "plan de tratamiento"
+    ],
+    "Epicrisis": [
+        "epicrisis",
+        "resumen clínico",
+        "informe de alta",
+        "informe de egreso",
+        "resumen de atención",
+        "resumen de hospitalización",
+        "informe final",
+        "resumen de caso"
+    ],
+    "Medicacion": [
+        "medicación",
+        "medicamentos",
+        "fármacos",
+        "tratamiento actual",
+        "medicamentos actuales",
+        "medicamentos prescritos",
+        "medicamentos en uso",
+        "fármacos utilizados",
+        "medicación habitual"
+    ],
+    "Habitos": [
+        "hábitos",
+        "estilo de vida",
+        "conductas",
+        "hábitos alimenticios",
+        "actividad física",
+        "hábitos de sueño",
+        "consumo de alcohol",
+        "consumo de tabaco",
+        "consumo de drogas",
+        "hábitos de higiene"
+    ],
+    "AntecedentesFamiliares": [
+        "antecedentes familiares",
+        "historia familiar",
+        "antecedentes hereditarios",
+        "enfermedades familiares",
+        "antecedentes de enfermedades en la familia",
+        "historia de enfermedades familiares",
+        "antecedentes de salud familiar"
+    ],
+    "ExamenesSolicitados": [
+        "exámenes solicitados",
+        "paraclínicos",
+        "laboratorio",
+        "pruebas diagnósticas",
+        "exámenes de laboratorio",
+        "exámenes de imagen",
+        "estudios solicitados",
+        "análisis clínicos",
+        "exámenes complementarios"
+    ],
+    "EducacionPaciente": [
+        "educación al paciente",
+        "recomendaciones",
+        "instrucciones",
+        "consejos",
+        "orientación al paciente",
+        "educación en salud",
+        "instrucciones de cuidado",
+        "recomendaciones de tratamiento"
+    ],
+    "Remisiones": [
+        "remisiones",
+        "interconsultas",
+        "referencias",
+        "remisión a especialista",
+        "interconsulta con",
+        "remisión médica",
+        "derivación"
+    ]
+}

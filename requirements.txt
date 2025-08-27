@@ -1,0 +1,23 @@
+fastapi
+uvicorn[standard]
+mysql-connector-python
+pdfplumber
+beautifulsoup4
+lxml
+pytesseract
+Pillow
+opencv-python-headless
+azure-storage-blob
+python-multipart
+python-dotenv
+spacy
+nltk
+python-jose[cryptography]
+reportlab
+# opcional si usas pdfminer:
+# pdfminer.six
+# Modelos spaCy
+es-core-news-sm
+
+# Para descargar el modelo:
+# python -m spacy download es_core_news_sm
