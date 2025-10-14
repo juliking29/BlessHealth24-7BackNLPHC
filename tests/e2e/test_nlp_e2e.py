@@ -1,3 +1,11 @@
+import sys
+import os
+
+# Agrega el directorio raíz del proyecto al path de Python
+current_dir = os.path.dirname(os.path.abspath(__file__))
+project_root = os.path.abspath(os.path.join(current_dir, '../..'))
+sys.path.insert(0, project_root)
+
 import pytest
 from fastapi.testclient import TestClient
 from app.main import app

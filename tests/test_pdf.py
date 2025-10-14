@@ -1,15 +1,16 @@
-# test_pdf.py
+# tests/test_pdf.py
 import sys
 sys.path.append('.')
 
 from app.infrastructure.pdf.pdf_reader import extract_text
 
-file_path = r"C:\DEV\flutter\Historia_Clinica_Juliana_Chavez_King_Extendida-1.pdf"
+def test_extract_text_from_pdf():
+    """Probar extracción de texto desde un PDF real"""
+    file_path = r"C:\DEV\flutter\Historia_Clinica_Juliana_Chavez_King_Extendida-1.pdf"
 
-try:
     texto = extract_text(file_path)
-    print("✅ Texto extraído:")
-    print(texto[:500] + "..." if len(texto) > 500 else texto)
-    print(f"Longitud del texto: {len(texto)} caracteres")
-except Exception as e:
-    print(f"❌ Error: {e}")
+
+    assert isinstance(texto, str)
+    assert len(texto) > 0   # que no esté vacío
+    # Opcional: verifica que aparezca tu nombre en el texto
+    assert "Juliana" in texto or "Chavez" in texto

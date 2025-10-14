@@ -1,143 +1,119 @@
 {
-    "MotivoConsulta": [
-        "motivo de consulta",
-        "motivo",
-        "motivo de ingreso",
-        "razón de consulta",
-        "motivo de atención",
-        "consulta por",
-        "razón de atención",
-        "motivo de visita",
-        "motivo de evaluación",
-        "motivo de presentación"
-    ],
-    "Antecedentes": [
-        "antecedentes",
-        "antecedentes personales",
-        "ap",
-        "historia clínica previa",
-        "antecedentes médicos",
-        "antecedentes patológicos",
-        "antecedentes quirúrgicos",
-        "antecedentes familiares",
-        "antecedentes sociales",
-        "antecedentes de enfermedades"
-    ],
-    "Alergias": [
-        "alergias",
-        "reacciones alérgicas",
-        "hipersensibilidad",
-        "intolerancias",
-        "alergias conocidas",
-        "alergias a medicamentos",
-        "alergias alimentarias",
-        "alergias ambientales",
-        "alergias a sustancias"
-    ],
-    "Exploracion": [
-        "exploración",
-        "examen físico",
-        "ef",
-        "evaluación física",
-        "examen clínico",
-        "exploración clínica",
-        "examen de estado físico",
-        "evaluación del estado general",
-        "exploración sistemática"
-    ],
-    "Diagnostico": [
-        "diagnóstico",
-        "diagnosticos",
-        "dx",
-        "diagnóstico clínico",
-        "diagnóstico diferencial",
-        "diagnóstico presuntivo",
-        "diagnóstico definitivo",
-        "diagnóstico médico",
-        "diagnóstico de laboratorio"
-    ],
-    "Tratamiento": [
-        "tratamiento",
-        "plan",
-        "plan de manejo",
-        "conducta",
-        "terapia",
-        "intervención",
-        "tratamiento médico",
-        "tratamiento farmacológico",
-        "tratamiento no farmacológico",
-        "plan de tratamiento"
-    ],
-    "Epicrisis": [
-        "epicrisis",
-        "resumen clínico",
-        "informe de alta",
-        "informe de egreso",
-        "resumen de atención",
-        "resumen de hospitalización",
-        "informe final",
-        "resumen de caso"
-    ],
-    "Medicacion": [
-        "medicación",
-        "medicamentos",
-        "fármacos",
-        "tratamiento actual",
-        "medicamentos actuales",
-        "medicamentos prescritos",
-        "medicamentos en uso",
-        "fármacos utilizados",
-        "medicación habitual"
-    ],
-    "Habitos": [
-        "hábitos",
-        "estilo de vida",
-        "conductas",
-        "hábitos alimenticios",
-        "actividad física",
-        "hábitos de sueño",
-        "consumo de alcohol",
-        "consumo de tabaco",
-        "consumo de drogas",
-        "hábitos de higiene"
-    ],
-    "AntecedentesFamiliares": [
-        "antecedentes familiares",
-        "historia familiar",
-        "antecedentes hereditarios",
-        "enfermedades familiares",
-        "antecedentes de enfermedades en la familia",
-        "historia de enfermedades familiares",
-        "antecedentes de salud familiar"
-    ],
-    "ExamenesSolicitados": [
-        "exámenes solicitados",
-        "paraclínicos",
-        "laboratorio",
-        "pruebas diagnósticas",
-        "exámenes de laboratorio",
-        "exámenes de imagen",
-        "estudios solicitados",
-        "análisis clínicos",
-        "exámenes complementarios"
-    ],
-    "EducacionPaciente": [
-        "educación al paciente",
-        "recomendaciones",
-        "instrucciones",
-        "consejos",
-        "orientación al paciente",
-        "educación en salud",
-        "instrucciones de cuidado",
-        "recomendaciones de tratamiento"
-    ],
-    "Remisiones": [
-        "remisiones",
-        "interconsultas",
-        "referencias",
-        "remisión a especialista",
-        "interconsulta con",
-        "remisión médica",
-        "derivación"
-    ]
+  "MotivoConsulta": [
+    "motivo de consulta", "motivo", "motivo de ingreso", "razón de consulta", "consulta por",
+    "motivo de atención", "motivo de visita", "motivo de evaluación", "motivo de emergencia",
+    "motivo:", "motivo de consulta:", "motivo de ingreso:", "razon de consulta", "razon de consulta:",
+    "MOTIVO", "MOTIVO DE CONSULTA", "MOTIVO DE CONSULTA:"
+  ],
+
+  "Alergias": [
+    "alergias", "alergia", "alergias:", "alergia:", "reacciones alérgicas", "alergias conocidas",
+    "alergias a medicamentos", "alergias alimentarias", "ALERGIAS", "ALERGIAS:"
+  ],
+
+  "EnfermedadesCronicas": [
+    "enfermedades crónicas", "enfermedades cronicas", "enfermedades crónicas:", "enfermedades cronicas:",
+    "patologías crónicas", "patologias cronicas", "crónicas", "cronicas",
+    "ENFERMEDADES CRÓNICAS", "ENFERMEDADES CRÓNICAS:", "ENFERMEDADES CRONICAS", "ENFERMEDADES CRONICAS:"
+  ],
+
+  "Medicacion": [
+    "medicación", "medicacion", "medicación actual", "medicación actual:", "medicamentos", "medicamentos:",
+    "medicamentos actuales", "medicacion:", "tratamiento farmacológico", "tratamiento farmacologico",
+    "MEDICACIÓN", "MEDICACIÓN:", "MEDICAMENTOS", "MEDICAMENTOS:"
+  ],
+
+  "Antecedentes": [
+    "antecedentes", "antecedentes personales", "antecedentes:", "antecedentes personales:",
+    "app", "ap", "antecedentes patológicos personales", "antecedentes patologicos personales",
+    "ANTECEDENTES", "ANTECEDENTES:", "ANTECEDENTES PERSONALES", "ANTECEDENTES PERSONALES:"
+  ],
+
+  "AntecedentesFamiliares": [
+    "antecedentes familiares", "af", "familiares", "antecedentes familiares:",
+    "historia familiar", "historia familiar:", "ANTECEDENTES FAMILIARES", "ANTECEDENTES FAMILIARES:"
+  ],
+
+  "ActividadFisica": [
+    "actividad física", "actividad fisica", "ejercicio", "actividad física:", "actividad fisica:",
+    "ejercicio físico", "ejercicio fisico", "ACTIVIDAD FÍSICA", "ACTIVIDAD FISICA:", "EJERCICIO:"
+  ],
+
+  "AlimentacionDiaria": [
+    "alimentación diaria", "alimentacion diaria", "dieta", "dieta:", "patrón alimentario",
+    "patron alimentario", "ALIMENTACIÓN DIARIA", "ALIMENTACION DIARIA:", "DIETA:"
+  ],
+
+  "Suenio": [
+    "sueño", "sueno", "higiene del sueño", "higiene del sueno", "patrón de sueño", "patron de sueno",
+    "sueño:", "sueno:", "SUEÑO", "SUEÑO:", "SUEÑO Y DESCANSO", "SUEÑO Y DESCANSO:"
+  ],
+
+  "Sexualidad": [
+    "sexualidad", "vida sexual", "sexualidad:", "vida sexual:",
+    "SEXUALIDAD", "SEXUALIDAD:"
+  ],
+
+  "Viajes": [
+    "viajes", "viajes:", "historia de viajes", "historial de viajes",
+    "VIAJES", "VIAJES:"
+  ],
+
+  "Alcohol": [
+    "alcohol", "consumo de alcohol", "alcohol:", "consumo de alcohol:",
+    "ALCOHOL", "ALCOHOL:"
+  ],
+
+  "SustanciasPsicoactivas": [
+    "sustancias psicoactivas", "psicoactivos", "spa", "consumo de sustancias",
+    "sustancias psicoactivas:", "consumo de sustancias:", "SUSTANCIAS PSICOACTIVAS", "SUSTANCIAS PSICOACTIVAS:"
+  ],
+
+  "Exploracion": [
+    "exploración", "exploracion", "examen físico", "examen fisico", "ef",
+    "exploración:", "examen físico:", "EXPLORACIÓN FÍSICA", "EXAMEN FÍSICO", "EXAMEN FISICO"
+  ],
+
+  "Diagnostico": [
+    "diagnóstico", "diagnostico", "dx", "diagnóstico principal", "diagnostico principal",
+    "diagnóstico:", "diagnostico:", "diagnóstico de ingreso", "diagnóstico de egreso",
+    "DIAGNÓSTICO", "DIAGNOSTICO", "DIAGNÓSTICO:", "DIAGNOSTICO:"
+  ],
+
+  "DiagnosticoDiferencial": [
+    "diagnóstico diferencial", "diagnostico diferencial", "diagnósticos diferenciales",
+    "diagnosticos diferenciales", "diagnóstico diferencial:", "diagnostico diferencial:",
+    "DIAGNÓSTICO DIFERENCIAL", "DIAGNOSTICO DIFERENCIAL", "DIAGNÓSTICOS DIFERENCIALES"
+  ],
+
+  "PlanManejo": [
+    "plan de manejo", "plan manejo", "plan:", "manejo:", "conducta a seguir",
+    "PLAN DE MANEJO", "PLAN MANEJO", "PLAN DE MANEJO:"
+  ],
+
+  "Tratamiento": [
+    "tratamiento", "conducta", "conducta terapéutica", "conducta terapeutica",
+    "tratamiento:", "conducta:", "TRATAMIENTO", "TRATAMIENTO:", "CONDUCTA", "CONDUCTA:"
+  ],
+
+  "Remisiones": [
+    "remisiones", "interconsultas", "remisiones:", "interconsultas:",
+    "referencia", "derivación", "derivacion", "REMISIONES", "REMISIONES:", "INTERCONSULTAS"
+  ],
+
+  "ExamenesSolicitados": [
+    "exámenes solicitados", "examenes solicitados", "paraclínicos", "paraclinicos",
+    "laboratorio", "exámenes:", "examenes:", "EXÁMENES SOLICITADOS", "EXAMENES SOLICITADOS", "PARACLÍNICOS", "PARACLINICOS"
+  ],
+
+  "EducacionPaciente": [
+    "educación al paciente", "educacion al paciente", "recomendaciones",
+    "instrucciones", "consejos", "educación:", "educacion:",
+    "EDUCACIÓN AL PACIENTE", "EDUCACION AL PACIENTE", "RECOMENDACIONES"
+  ],
+
+  "Epicrisis": [
+    "epicrisis", "resumen clínico", "resumen clinico", "epicrisis:",
+    "informe de alta", "informe de egreso", "EPICRISIS", "EPICRISIS:"
+  ]
 }

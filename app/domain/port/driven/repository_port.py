@@ -4,19 +4,27 @@ from app.domain.entity.historia_clinica import HistoriaClinica
 class RepositoryPort(ABC):
     """
     Puerto que define la interfaz para interactuar con la base de datos.
-    La implementación concreta estará en infraestructura/repository/historia_repository.py
+    Define las operaciones permitidas tanto sobre las historias originales
+    como sobre los resultados NLP derivados.
     """
-    
-    @abstractmethod
-    def guardar_historia(self, historia: HistoriaClinica):
-        """
-        Guarda o actualiza la historia clínica procesada en la DB.
-        """
-        pass
 
+    # -------------------------------------------------------------------
+    # 🔹 Lectura: historia clínica base
+    # -------------------------------------------------------------------
     @abstractmethod
     def obtener_historia(self, id_historia: int) -> HistoriaClinica:
         """
-        Recupera una historia clínica desde la DB para completar datos si es necesario.
+        Recupera una historia clínica original desde la base de datos principal (HISTORIAS_CLINICAS).
+        """
+        pass
+
+    # -------------------------------------------------------------------
+    # 🔹 Escritura: resultados del procesamiento NLP
+    # -------------------------------------------------------------------
+    @abstractmethod
+    def guardar_resultado_nlp(self, historia: HistoriaClinica):
+        """
+        Guarda los resultados procesados por el motor NLP en la tabla HISTORIAS_CLINICAS_NLP.
+        No modifica los registros originales de HISTORIAS_CLINICAS.
         """
         pass

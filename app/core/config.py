@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     AZURE_BLOB_CONTAINER: str
 
     # JWT (agregado para seguridad/autenticación)
-    SECRET_KEY: str = "supersecretkey"  # ⚠️ cámbialo en producción
+    SECRET_KEY: str = "supersecretkey" 
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60
 

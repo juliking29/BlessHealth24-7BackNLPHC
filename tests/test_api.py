@@ -45,11 +45,11 @@ def test_process_text_endpoint():
     )
     assert response.status_code == 200
     data = response.json()
-    assert "processed_text" in data  # Corregido: texto_procesado → processed_text
+    assert "processed_text" in data 
     assert data["status"] == "success"
     assert "entities" in data
 
-# Comentar estos tests hasta que implementes autenticación JWT
+# tests hasta que implementes autenticación JWT
 # def test_obtener_historia_autenticado(monkeypatch):
 #     """Probar que un usuario con JWT válido puede obtener su historia clínica"""
 #     token = "Bearer faketoken"

@@ -1,8 +1,36 @@
+descartado
+descartada
 descartar
-no se observa
-no se encuentra
-no se reporta
-sin evidencia
-sin hallazgos
-sin síntomas
-no se detecta
+descartadas
+se descarta
+se descartó
+se excluye
+se excluyó
+se rechaza
+se rechazó
+se niega
+se negó
+se omite
+se eliminó
+se elimina
+se prescinde
+se renuncia
+se suprime
+se desestima
+se desechó
+se desecha
+se pasa por alto
+se considera improbable
+se considera poco probable
+poco probable
+no concluyente
+no confirmada
+no confirmado
+no se confirma
+sin confirmación
+sin correlato clínico
+sin relevancia clínica
+sin hallazgos positivos
+sin valor patológico
+de baja probabilidad
+de escasa relevancia
